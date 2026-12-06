@@ -1,4 +1,4 @@
-2<p align="center">
+<p align="center">
   <a href="https://github.com/Sa1ler">
     <img src="assets/banner.png" width="100%" alt="Sa1ler — Developer · Linux Enthusiast">
   </a>
@@ -16,7 +16,5 @@
 </p>
 
 <p align="center">
-  <img src="assets/stats.svg" width="36%" alt="GitHub Stats — 1.2k+ total commits, 98 repositories, 8k+ profile views">
-  <img src="assets/languages.svg" width="36%" alt="Top Languages — Python 52.4%, QML 24.1%, Rust 12.7%, Other 10.8%">
   <img src="assets/wave.svg" width="24%" alt="">
 </p>
