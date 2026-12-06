@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 268" font-family="'Segoe UI','Noto Sans',Ubuntu,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#121a2c"/><stop offset="1" stop-color="#0e1424"/>
+    </linearGradient>
+    <radialGradient id="topGlow" cx="0.5" cy="0" r="1">
+      <stop offset="0" stop-color="#3b82f6" stop-opacity="0.16"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="catGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#4f8dff" stop-opacity="0.22"/><stop offset="1" stop-color="#4f8dff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hy" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00c8ff"/><stop offset="1" stop-color="#00ffd0"/>
+    </linearGradient>
+    <linearGradient id="qml" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3d6ef7"/><stop offset="1" stop-color="#7b5cff"/>
+    </linearGradient>
+    <clipPath id="c"><rect x="1" y="1" width="1198" height="266" rx="16"/></clipPath>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#4f8dff" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="266" rx="16" fill="url(#card)" stroke="#24335a"/>
+  <g clip-path="url(#c)">
+    <ellipse cx="240" cy="0" rx="480" ry="130" fill="url(#topGlow)"/>
+    <ellipse cx="900" cy="130" rx="180" ry="110" fill="url(#catGlow)"/>
+    <path d="M18 2 H1182" stroke="#8cb4ff" stroke-opacity="0.10"/>
+  </g>
+
+  <text x="42" y="84" font-size="36" font-weight="700" fill="#eef3fa">Hi there! 👋</text>
+  <text x="42" y="126" font-size="19" fill="#9aa8bf">I'm Sa1ler, a developer who loves Linux,</text>
+  <text x="42" y="154" font-size="19" fill="#9aa8bf">customization and clean code.</text>
+
+  <!-- tech pills -->
+  <g font-size="14.5" font-weight="600" fill="#d7e3f4">
+    <rect x="42" y="190" width="130" height="38" rx="19" fill="#151f38" stroke="#2c3d66"/>
+    <g transform="translate(55,200)">
+      <path fill="#1793d1" d="M9 1 C8 3.6 7.3 5.2 6.1 7.6 C6.9 8.5 7.9 9.3 9.4 10.3 C7.8 9.7 6.7 9 5.8 8.3 C4.2 11.5 2.2 14.9 0.5 17.5 C3.4 15.9 5.8 15 7.9 14.7 C7.78 14.2 7.74 13.7 7.78 13.2 C7.9 11.2 8.9 9.7 10.1 9.8 C11.3 9.9 12.2 11.6 12.1 13.6 C12.08 14 12.03 14.4 11.96 14.75 C14 15.15 16.3 16.05 18.6 17.5 C17.3 15.2 16.2 13.1 15.2 11.1 C14.3 10.4 13.4 9.7 12.2 9 C13.3 9.3 14.2 9.7 14.9 10.1 C12.3 5.3 10.9 3.2 9 1 Z"/>
+    </g>
+    <text x="81" y="214">Arch Linux</text>
+
+    <rect x="184" y="190" width="100" height="38" rx="19" fill="#151f38" stroke="#2c3d66"/>
+    <g transform="translate(197,200)">
+      <path fill="#3776ab" d="M8.8 0.8 c-2.4 0 -4 1 -4 2.8 v2 h4.4 v0.7 H2.6 c-1.9 0 -2.8 1.5 -2.8 3.6 0 2.2 0.9 3.5 2.8 3.5 h1.6 v-2.3 c0 -1.9 1.6 -3.4 3.5 -3.4 h3.4 c1.6 0 2.8 -1.2 2.8 -2.8 V3.6 c0 -1.7 -1.5 -2.8 -3.9 -2.8 z"/>
+      <circle cx="6.6" cy="3.2" r="0.9" fill="#fff"/>
+      <path fill="#ffd43b" d="M9.2 17.2 c2.4 0 4 -1 4 -2.8 v-2 h-4.4 v-0.7 h6.6 c1.9 0 2.8 -1.5 2.8 -3.6 0 -2.2 -0.9 -3.5 -2.8 -3.5 h-1.6 v2.3 c0 1.9 -1.6 3.4 -3.5 3.4 h-3.4 c-1.6 0 -2.8 1.2 -2.8 2.8 v2.3 c0 1.7 1.5 2.8 3.9 2.8 z"/>
+      <circle cx="11.4" cy="14.8" r="0.9" fill="#fff"/>
+    </g>
+    <text x="223" y="214">Python</text>
+
+    <rect x="296" y="190" width="85" height="38" rx="19" fill="#151f38" stroke="#2c3d66"/>
+    <g transform="translate(309,200)">
+      <circle cx="9" cy="9" r="7.8" fill="none" stroke="#f08c2e" stroke-width="2.4" stroke-dasharray="2.2 2.9"/>
+      <circle cx="9" cy="9" r="6.2" fill="none" stroke="#f08c2e" stroke-width="1.4"/>
+      <text x="9" y="12.4" font-size="9" font-weight="700" fill="#f08c2e" text-anchor="middle">R</text>
+    </g>
+    <text x="335" y="214">Rust</text>
+
+    <rect x="393" y="190" width="87" height="38" rx="19" fill="#151f38" stroke="#2c3d66"/>
+    <g transform="translate(406,200)">
+      <rect x="1" y="1" width="16" height="16" rx="4" fill="url(#qml)"/>
+      <text x="9" y="13" font-size="10.5" font-weight="700" fill="#fff" text-anchor="middle">Q</text>
+    </g>
+    <text x="432" y="214">QML</text>
+
+    <rect x="492" y="190" width="129" height="38" rx="19" fill="#151f38" stroke="#2c3d66"/>
+    <g transform="translate(505,200)">
+      <path d="M9 1 L17 9 L9 17 L1 9 Z" fill="none" stroke="#59b7ff" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M9 5.5 L12.5 9 L9 12.5 L5.5 9 Z" fill="#59b7ff"/>
+    </g>
+    <text x="531" y="214">Quickshell</text>
+
+    <rect x="633" y="190" width="117" height="38" rx="19" fill="#151f38" stroke="#2c3d66"/>
+    <g transform="translate(646,200)" fill="none" stroke="url(#hy)" stroke-width="2" stroke-linecap="round">
+      <path d="M3.5 2.5 C3.5 8 5 10.5 9 12.5 C13 10.5 14.5 8 14.5 2.5"/>
+      <path d="M9 6 V16"/>
+    </g>
+    <text x="672" y="214">Hyprland</text>
+  </g>
+
+  <!-- peeking cat -->
+  <g transform="translate(788,52)" fill="none" stroke="#a7c4f2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#soft)">
+    <path d="M28 100 C24 84 26 68 34 58 L44 24 L64 50 C80 42 118 42 134 50 L154 22 L164 58 C172 68 174 84 170 100"/>
+    <path d="M62 82 Q70 74 78 82 M118 82 Q126 74 134 82"/>
+    <path d="M92 94 Q95 98 98 94 Q101 98 104 94" stroke-width="2.4"/>
+    <path d="M10 76 L36 80 M12 92 L36 88 M162 80 L188 76 M162 88 L186 92" stroke-width="2.4"/>
+    <path d="M4 122 H226"/>
+    <path d="M56 122 C58 110 66 104 74 104 C82 104 88 110 90 122 M116 122 C118 110 126 104 134 104 C142 104 148 110 150 122"/>
+    <path d="M70 110 V117 M80 110 V117 M130 110 V117 M140 110 V117" stroke-width="2"/>
+    <path d="M8 26 L20 36 M26 10 L32 24 M2 48 L14 52" stroke="#7db4ff" stroke-width="2.6"/>
+  </g>
+
+  <!-- quote -->
+  <line x1="1030" y1="72" x2="1030" y2="196" stroke="#26365a" stroke-width="1.5"/>
+  <text x="1048" y="120" font-size="16" font-style="italic" fill="#c9d6ec">“Build. Customize.</text>
+  <text x="1048" y="146" font-size="16" font-style="italic" fill="#c9d6ec">Improve.”</text>
+  <rect x="1048" y="168" width="36" height="3" rx="1.5" fill="#4f8dff"/>
+</svg>

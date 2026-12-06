@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 570 128" font-family="'Segoe UI','Noto Sans',Ubuntu,Helvetica,Arial,sans-serif">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#121a2c"/><stop offset="1" stop-color="#0e1424"/>
+    </linearGradient>
+    <filter id="glow" x="-60%" y="-60%" width="220%" height="220%">
+      <feDropShadow dx="0" dy="0" stdDeviation="3.5" flood-color="#4f8dff" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+  <rect x="1" y="1" width="568" height="126" rx="14" fill="url(#card)" stroke="#24335a"/>
+  <rect x="26" y="34" width="60" height="60" rx="12" fill="#16233f" stroke="#2b3d66"/>
+  <g transform="translate(56,64)" filter="url(#glow)">
+    <g fill="none" stroke="#6ea8ff" stroke-width="2">
+      <ellipse cx="0" cy="-10" rx="4.2" ry="8"/>
+      <ellipse cx="0" cy="-10" rx="4.2" ry="8" transform="rotate(45)"/>
+      <ellipse cx="0" cy="-10" rx="4.2" ry="8" transform="rotate(90)"/>
+      <ellipse cx="0" cy="-10" rx="4.2" ry="8" transform="rotate(135)"/>
+      <ellipse cx="0" cy="-10" rx="4.2" ry="8" transform="rotate(180)"/>
+      <ellipse cx="0" cy="-10" rx="4.2" ry="8" transform="rotate(225)"/>
+      <ellipse cx="0" cy="-10" rx="4.2" ry="8" transform="rotate(270)"/>
+      <ellipse cx="0" cy="-10" rx="4.2" ry="8" transform="rotate(315)"/>
+    </g>
+    <circle r="3" fill="#6ea8ff"/>
+  </g>
+  <text x="106" y="58" font-size="21" font-weight="700" fill="#eef3fa">iriswall</text>
+  <text x="106" y="86" font-size="14.5" fill="#93a1b8">A lightweight wallpaper daemon for Wayland.</text>
+  <circle cx="522" cy="64" r="20" fill="#1a2440" stroke="#2b3d66"/>
+  <path d="M513 64 H531 M526 58 L532 64 L526 70" fill="none" stroke="#d5e2f4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
